@@ -1,0 +1,9 @@
+hotel_name,CancelledBookings,TotalBookings,CancellationRate
+Le Bristol,3,6,50.00000000000000
+The Grand Hyatt,3,7,42.85714285714286
+Hotel Lutetia,2,6,33.33333333333333
+The Savoy,2,6,33.33333333333333
+Mandarin Oriental,0,6,0E-14
+The Ritz,0,7,0E-14
+The Plaza,0,6,0E-14
+Park Hyatt,0,6,0E-14
